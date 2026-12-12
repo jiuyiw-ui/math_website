@@ -1,0 +1,210 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Algebra 2 Studio — Concepts & Examples</title>
+  <style>
+    @import url('https://googleapis.com');
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background-color: #f4f6fa;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 6px;
+    }
+
+    /* Navigation links change color on hover */
+    nav a {
+      margin: 0 12px;
+      text-decoration: none;
+      color: #1e293b;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #3b82f6;
+    }
+
+    /* Welcome card */
+    .welcome-box {
+      background-color: white;
+      padding: 24px;
+      margin-bottom: 32px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      text-align: center;
+    }
+
+    input {
+      padding: 10px 14px;
+      font-size: 15px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      border: 1px solid #94a3b8;
+      border-radius: 6px;
+      margin-right: 8px;
+      width: 220px;
+    }
+
+    /* Algebra 2 cards change color on hover */
+    .project {
+      background-color: white;
+      padding: 20px;
+      margin-bottom: 16px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .project:hover {
+      background-color: #1d4ed8;
+      color: white;
+    }
+
+    /* Styling for math formulas inside cards */
+    .formula {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 6px 12px;
+      background-color: #eef2ff;
+      color: #1e3a8a;
+      font-family: 'Courier New', monospace;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+
+    /* Buttons change color on hover */
+    .btn {
+      display: inline-block;
+      padding: 10px 22px;
+      background-color: #0f172a;
+      color: white;
+      text-decoration: none;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e11d48;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Algebra 2 Studio</h1>
+    <p>Functions, Polynomials & Real-World Modeling</p>
+    <nav>
+      <a href="#about">Overview</a>
+      <a href="#topics">Core Topics</a>
+      <a href="#examples">Examples</a>
+      <a href="#contact">Questions</a>
+    </nav>
+  </header>
+
+  <!-- Interactive Welcome Section -->
+  <section class="welcome-box">
+    <h2 id="result">Welcome, Student</h2>
+    <p>Enter your name to personalize your study guide:</p>
+    <input type="text" id="username" placeholder="Enter your name">
+    <button class="btn" onclick="welcomeUser()">Submit</button>
+  </section>
+
+  <section id="about">
+    <h2>Course Overview</h2>
+    <p>Algebra 2 expands beyond linear equations to explore quadratic, polynomial, exponential, and logarithmic functions.</p>
+  </section>
+
+  <section id="topics">
+    <h2>Core Topics</h2>
+
+    <div class="project">
+      <h3>Quadratic Functions & Complex Numbers</h3>
+      <p>Graphing parabolas, completing the square, and solving equations with imaginary roots (i = &radic;-1).</p>
+    </div>
+
+    <div class="project">
+      <h3>Polynomials & Rational Expressions</h3>
+      <p>Factoring higher-degree polynomials, finding zeros, and identifying vertical or horizontal asymptotes.</p>
+    </div>
+
+    <div class="project">
+      <h3>Exponentials & Logarithms</h3>
+      <p>Modeling compound interest, population growth, and radioactive decay using inverse functions.</p>
+    </div>
+  </section>
+
+  <!-- New Algebra 2 Examples Section -->
+  <section id="examples">
+    <h2>Algebra 2 Examples</h2>
+
+    <div class="project">
+      <h3>Example 1: Quadratic Formula</h3>
+      <p>Solve <strong>2x&sup2; + 5x &minus; 3 = 0</strong> using the quadratic formula:</p>
+      <span class="formula">x = (-b &plusmn; &radic;(b&sup2; - 4ac)) / 2a &rarr; x = 0.5, -3</span>
+    </div>
+
+    <div class="project">
+      <h3>Example 2: Logarithmic Equation</h3>
+      <p>Rewrite and solve <strong>log<sub>2</sub>(x) = 5</strong> in exponential form:</p>
+      <span class="formula">2<sup>5</sup> = x &rarr; x = 32</span>
+    </div>
+
+    <div class="project">
+      <h3>Example 3: Factoring Difference of Cubes</h3>
+      <p>Factor <strong>x&sup3; &minus; 8</strong> completely:</p>
+      <span class="formula">x&sup3; - 2&sup3; = (x - 2)(x&sup2; + 2x + 4)</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Need Extra Help?</h2>
+    <a href="mailto:tutor@algebra2studio.example" class="btn">Ask a Math Question</a>
+  </section>
+
+  <script>
+    alert("Welcome to Algebra 2 Studio!");
+
+    function welcomeUser() {
+      let name = document.getElementById("username").value.trim();
+
+      if (name === "") {
+        alert("Enter a valid name");
+      } else if (!isNaN(name)) {
+        alert("Enter a string not a number");
+      } else {
+        alert("Welcome " + name + "!");
+        document.getElementById("result").innerHTML = "Welcome, " + name + "!";
+      }
+    }
+  </script>
+
+</body>
+</html>
